@@ -1,0 +1,6 @@
+type: specs.openrewrite.org/v1beta/recipe
+name: org.stockora.UpgradeSpringBoot33
+displayName: Upgrade Spring Boot to 3.3
+description: Upgrade Spring Boot to 3.3.x to fix CVE vulnerabilities
+recipeList:
+  - org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_3
