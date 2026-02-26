@@ -1,0 +1,13 @@
+com\stockora\product\entity\Product.class
+com\stockora\product\security\ApiKeyFilter.class
+com\stockora\product\dto\ProductRequest.class
+com\stockora\product\dto\ProductResponse.class
+com\stockora\product\entity\Product$ProductBuilder.class
+com\stockora\product\controller\ProductController.class
+com\stockora\product\exception\ErrorResponse.class
+com\stockora\product\exception\ResourceNotFoundException.class
+com\stockora\product\exception\GlobalExceptionHandler.class
+com\stockora\product\service\ProductService.class
+com\stockora\product\ProductServiceApplication.class
+com\stockora\product\repository\ProductRepository.class
+com\stockora\product\dto\ProductResponse$ProductResponseBuilder.class

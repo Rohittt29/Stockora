@@ -1,0 +1,15 @@
+com\stockora\inventory\entity\Inventory.class
+com\stockora\inventory\InventoryServiceApplication.class
+com\stockora\inventory\exception\GlobalExceptionHandler.class
+com\stockora\inventory\controller\InventoryController.class
+com\stockora\inventory\dto\InventoryResponse.class
+com\stockora\inventory\exception\ErrorResponse.class
+com\stockora\inventory\entity\Inventory$InventoryBuilder.class
+com\stockora\inventory\dto\InventoryRequest.class
+com\stockora\inventory\service\InventoryService.class
+com\stockora\inventory\exception\InsufficientStockException.class
+com\stockora\inventory\security\ApiKeyFilter.class
+com\stockora\inventory\repository\InventoryRepository.class
+com\stockora\inventory\exception\ResourceNotFoundException.class
+com\stockora\inventory\dto\InventoryResponse$InventoryResponseBuilder.class
+com\stockora\inventory\config\AppConfig.class

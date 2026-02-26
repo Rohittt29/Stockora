@@ -1,0 +1,11 @@
+E:\Stockora\product-service\src\main\java\com\stockora\product\controller\ProductController.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\dto\ProductRequest.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\dto\ProductResponse.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\entity\Product.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\exception\ErrorResponse.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\exception\GlobalExceptionHandler.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\exception\ResourceNotFoundException.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\ProductServiceApplication.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\repository\ProductRepository.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\security\ApiKeyFilter.java
+E:\Stockora\product-service\src\main\java\com\stockora\product\service\ProductService.java

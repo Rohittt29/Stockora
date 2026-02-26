@@ -1,0 +1,13 @@
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\config\AppConfig.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\controller\InventoryController.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\dto\InventoryRequest.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\dto\InventoryResponse.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\entity\Inventory.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\exception\ErrorResponse.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\exception\GlobalExceptionHandler.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\exception\InsufficientStockException.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\exception\ResourceNotFoundException.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\InventoryServiceApplication.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\repository\InventoryRepository.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\security\ApiKeyFilter.java
+E:\Stockora\inventory-service\src\main\java\com\stockora\inventory\service\InventoryService.java
